@@ -1,4 +1,4 @@
-# Credit Risk Prediction using Machine Learning
+# AI Powered alternate credit scoring​
 
 ## 🏆 Hackathon Submission
 
