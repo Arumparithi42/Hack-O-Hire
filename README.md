@@ -30,15 +30,16 @@ Since the dataset is highly imbalanced (fewer defaulters than non-defaulters), s
 
 ---
 
-## 🛠️ Technologies Used
-- Python
-- Pandas
-- NumPy
-- Matplotlib & Seaborn
-- Scikit-learn
-- XGBoost
-- Imbalanced-learn (SMOTE)
+## 🛠️ Technologies & Libraries Used
+
+- Python 3.12.6
 - Jupyter Notebook
+- Pandas & NumPy (Data Processing)
+- Matplotlib & Seaborn (Data Visualization)
+- Scikit-learn (Modeling & Evaluation)
+- XGBoost (Gradient Boosting)
+- Imbalanced-learn (SMOTE for class imbalance handling)
+- SHAP (Model interpretability)
 
 ---
 
@@ -49,11 +50,17 @@ Since the dataset is highly imbalanced (fewer defaulters than non-defaulters), s
 
 ---
 
-## 📊 Model Performance
+## 📊 Model Performance Comparison
 
-| Model | AUC Score | Accuracy |
-|-------|-----------|----------|
-| Logistic Regression | 0.717 | 0.680 |
-| Random Forest | 0.822 | 0.893 |
-| XGBoost | 0.850 | 0.821 |
+| Model | AUC-ROC | Accuracy | Recall (Defaulters) | F1-Score (Defaulters) |
+|-------|----------|----------|---------------------|-----------------------|
+| Logistic Regression | 0.717 | 0.681 | 0.64 | 0.21 |
+| Random Forest | 0.822 | 0.893 | 0.45 | 0.36 |
+| XGBoost | 0.851 | 0.821 | 0.71 | 0.35 |
 
+
+### 🏅 Final Model Selection
+
+Although Random Forest achieved the highest accuracy, XGBoost delivered the highest AUC and significantly better recall for defaulters (71%).
+
+Since missing a defaulter can result in financial loss, XGBoost was selected as the final model.
